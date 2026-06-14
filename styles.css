@@ -1,0 +1,78 @@
+/* Always write comments in the code in English in this chat and in all future chats. */
+
+/* Base style for all injected applied badges */
+.applied-tracker-badge {
+  background-color: #4caf50;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  display: inline-block;
+  vertical-align: middle;
+  font-family: sans-serif;
+  font-weight: bold;
+  transform: rotate(-5deg); /* Slightly tilted */
+}
+
+/* Specific styling for the main top-centered badge */
+#applied-badge-main {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-7deg); /* Centered and slightly more tilted */
+  font-size: 18px; /* Slightly larger */
+  padding: 6px 14px;
+  z-index: 10;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Ensure the main title container can host the absolute badge correctly */
+.tracker-main-title-container {
+  position: relative !important;
+}
+
+/* Class to highlight the entire background of targeted headers when applied */
+.applied-header-highlight {
+  background-color: rgba(76, 175, 80, 0.25) !important; /* Light green, semi-transparent */
+  color: inherit !important; /* Keep original text color or adapt */
+  padding: 15px !important;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Style for the embedded sidebar indicator - static layout */
+#tracker-sidebar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: #000000;
+  color: white;
+  padding: 12px 35px 12px 20px; /* Extra padding on the right for the close button */
+  border-radius: 8px;
+  border: 2px solid #4caf50;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  z-index: 9999;
+  font-family: sans-serif;
+  direction: rtl;
+  font-size: 14px;
+}
+
+/* Close button inside the sidebar */
+#tracker-sidebar-close {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #aaa;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.2s;
+  pointer-events: auto; /* Enable clicks specifically for this button */
+}
+
+#tracker-sidebar-close:hover {
+  color: #ff5252;
+}
